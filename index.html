@@ -6,188 +6,287 @@
 <title>Sotaque: pegue o sotaque conversando</title>
 <meta name="description" content="Tutor de idiomas no WhatsApp para brasileiros. Conversa por texto ou áudio, correção na hora e revisão no dia certo. Inglês, francês, espanhol, italiano, chinês e árabe, do A1 ao B2.">
 <meta name="theme-color" content="#12372F">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,600..800,100&family=Figtree:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@500;700&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="css/sotaque.css">
+<link rel="stylesheet" href="css/site.css">
 <script>document.documentElement.classList.add("js")</script>
-<script src="main.js" defer></script>
+<script type="module" src="js/main.js"></script>
 </head>
-<body>
-<div class="sq" style="background: var(--bg)">
-  <section style="background: #12372F; color: #EEF4EC; padding: 28px 0 104px; overflow: hidden">
-    <div class="wrap">
-      <nav style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 64px">
-        <img src="assets/sotaque-logo-reverse.svg" alt="Sotaque" style="height: 44px">
-        <div class="nav-links" style="display: flex; align-items: center; gap: 28px; font: 600 15px/20px var(--font-text)">
-          <a href="#como" style="color: #EEF4EC; text-decoration: none">Como funciona</a>
-          <a href="#idiomas" style="color: #EEF4EC; text-decoration: none">Idiomas</a>
-          <a class="sq-btn sq-btn--accent" href="#comecar" style="min-height: 44px; text-decoration: none">Começar no WhatsApp</a>
-        </div>
-      </nav>
+<body class="sq">
 
-      <div class="hero-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center">
-        <div style="display: grid; gap: 24px">
-          <h1 class="h1">Pegue o sotaque conversando.</h1>
-          <p class="lead" style="color: #8FB3A6">Um tutor de idiomas no seu WhatsApp. Você manda mensagem ou áudio, ele responde, corrige com carinho e lembra do que você esqueceu. Do A1 ao B2.</p>
-          <div style="display: flex; gap: 14px; flex-wrap: wrap">
-            <a class="sq-btn sq-btn--accent" href="#comecar" style="text-decoration: none; min-height: 56px; font-size: 17px">Começar grátis</a>
-            <a class="sq-btn sq-btn--outline-light" href="#como" style="text-decoration: none; min-height: 56px; color: #EEF4EC; border: 2px solid #8FB3A6">Ver como funciona</a>
-          </div>
-          <div style="display: flex; align-items: center; gap: 12px; margin-top: 8px">
-            <div style="display: flex">
-              <img class="px" src="assets/tutor-camille.svg" alt="" width="40" height="40" style="border-radius: 999px; background: #FBE3A6; border: 2px solid #12372F">
-              <img class="px" src="assets/tutor-sam.svg" alt="" width="40" height="40" style="border-radius: 999px; background: #FBE3A6; border: 2px solid #12372F; margin-left: -10px">
-              <img class="px" src="assets/tutor-lucia.svg" alt="" width="40" height="40" style="border-radius: 999px; background: #FBE3A6; border: 2px solid #12372F; margin-left: -10px">
-              <img class="px" src="assets/tutor-luca.svg" alt="" width="40" height="40" style="border-radius: 999px; background: #FBE3A6; border: 2px solid #12372F; margin-left: -10px">
-              <img class="px" src="assets/tutor-lin.svg" alt="" width="40" height="40" style="border-radius: 999px; background: #FBE3A6; border: 2px solid #12372F; margin-left: -10px">
-              <img class="px" src="assets/tutor-layla.svg" alt="" width="40" height="40" style="border-radius: 999px; background: #FBE3A6; border: 2px solid #12372F; margin-left: -10px">
-            </div>
-            <span style="font: 600 15px/20px var(--font-text); color: #EEF4EC">6 tutores, um para cada idioma</span>
-          </div>
-        </div>
+<header class="topbar" data-topbar>
+  <a class="topbar__logo" href="#topo" aria-label="Sotaque, início">
+    <img src="assets/brand/sotaque-logo-reverse.svg" alt="" width="112" height="35">
+  </a>
+  <nav class="topbar__nav" aria-label="Seções">
+    <a class="roll" href="#como" data-roll="Como funciona|How it works|Comment ça marche|Cómo funciona|Come funziona|怎么用">Como funciona</a>
+    <a class="roll" href="#tutores" data-roll="Tutores|Tutors|Tuteurs|Profesores|Insegnanti|老师">Tutores</a>
+  </nav>
+  <a class="sq-btn sq-btn--accent topbar__cta" href="#comecar">Começar no WhatsApp</a>
+</header>
 
-        <div class="hero-art" style="position: relative; height: 500px">
-          <div id="hero-chat" style="position: absolute; inset: 24px 0 24px 36px; display: grid; gap: 12px; align-content: start; padding: 22px; border-radius: 28px; background: #EEF4EC; color: #12372F; box-shadow: 0 8px 0 #0A211C">
-            <div style="display: flex; align-items: center; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid var(--line)">
-              <img class="px" src="assets/tutor-camille.svg" alt="" width="40" height="40" style="border-radius: 999px; background: #FBE3A6">
-              <div><div style="font: 700 16px/20px var(--font-display)">Camille</div><div style="font: 500 12px/16px var(--font-text); color: var(--ink-muted)">Francês · A2</div></div>
-              <span class="sq-streak" style="margin-left: auto; font-size: 15px"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 4 5 5.5 5 11a5 5 0 0 1-10 0c0-2.5 1.2-4 2.5-5 .2 2 1 3 2 3.5C11 8 11 5 12 2z"/></svg>12</span>
-            </div>
-            <div data-chat-step="tutor" class="sq-msg sq-msg--tutor" style="max-width: 88%">Salut ! Tu as fait quoi ce week-end ?</div>
-            <div data-chat-step="learner" class="sq-msg sq-msg--learner" style="max-width: 88%">Samedi je vais au cinéma.</div>
-            <div data-chat-step="fix" class="sq-fix">
+<main id="topo">
+
+  <!-- Topo -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <h1 class="h1">Pegue o sotaque conversando.</h1>
+        <p class="lead">Um tutor de idiomas no seu WhatsApp. Você manda mensagem ou áudio, ele responde, corrige com carinho e lembra do que você esqueceu. Do A1 ao B2.</p>
+        <div class="hero__actions">
+          <a class="sq-btn sq-btn--accent btn-shine" href="#comecar">Começar grátis <span class="btn-arrow" aria-hidden="true">→</span></a>
+          <a class="sq-btn btn-outline" href="#como">Ver como funciona</a>
+        </div>
+        <div class="hero__tutors">
+          <ul class="avatar-stack" aria-label="Os seis tutores">
+            <li><img class="px" src="assets/tutors/camille.svg" alt="Camille" width="40" height="40"><span>Camille</span></li>
+            <li><img class="px" src="assets/tutors/sam.svg" alt="Sam" width="40" height="40"><span>Sam</span></li>
+            <li><img class="px" src="assets/tutors/lucia.svg" alt="Lucía" width="40" height="40"><span>Lucía</span></li>
+            <li><img class="px" src="assets/tutors/luca.svg" alt="Luca" width="40" height="40"><span>Luca</span></li>
+            <li><img class="px" src="assets/tutors/lin.svg" alt="Lin" width="40" height="40"><span>Lin</span></li>
+            <li><img class="px" src="assets/tutors/layla.svg" alt="Layla" width="40" height="40"><span>Layla</span></li>
+          </ul>
+          <span>6 tutores, um para cada idioma</span>
+        </div>
+      </div>
+
+      <div class="hero__art" data-drag-area>
+        <div class="chat" id="hero-chat" aria-label="Exemplo de conversa com a Camille">
+          <div class="chat__head">
+            <img class="px" src="assets/tutors/camille.svg" alt="" width="40" height="40">
+            <div><b>Camille</b><small>Francês · A2</small></div>
+            <span class="sq-streak chat__streak"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 4 5 5.5 5 11a5 5 0 0 1-10 0c0-2.5 1.2-4 2.5-5 .2 2 1 3 2 3.5C11 8 11 5 12 2z"/></svg>12</span>
+          </div>
+          <div class="chat__body">
+            <div class="sq-msg sq-msg--tutor" data-chat-step="tutor">Salut ! Tu as fait quoi ce week-end ?</div>
+            <div class="sq-msg sq-msg--learner" data-chat-step="learner">Samedi je vais au cinéma.</div>
+            <div class="sq-fix" data-chat-step="fix">
               <div class="sq-fix__head">✏️ Correção</div>
               <div class="sq-fix__line"><span class="sq-fix__was">je vais</span><span aria-hidden="true">→</span><span class="sq-fix__now">je suis allé</span></div>
               <div class="sq-fix__why">Passado pede passé composé.</div>
             </div>
-            <div data-chat-step="tutor" class="sq-msg sq-msg--tutor" style="max-width: 88%">Super ! Quel film ?</div>
+            <div class="sq-msg sq-msg--learner" data-chat-step="learner">Samedi je suis allé au cinéma !</div>
+            <div class="sq-msg sq-msg--tutor" data-chat-step="tutor">Parfait ! Quel film ?</div>
           </div>
-          <div class="float" style="top: 0; left: 0; width: 60px; height: 60px; transform: rotate(-8deg)">é</div>
-          <div class="float" style="bottom: 6px; left: 2px; width: 64px; height: 64px; transform: rotate(6deg)">你</div>
-          <div class="float" style="bottom: 120px; left: -6px; width: 58px; height: 58px; transform: rotate(5deg)">ع</div>
-          <div class="float" style="top: -6px; right: 110px; width: 52px; height: 52px; transform: rotate(-4deg)">ñ</div>
-          <img class="px tico-hop" src="assets/tico-reverse.svg" alt="" width="112" height="112" style="position: absolute; right: -30px; bottom: -14px; width: 112px; height: 112px">
+          <button class="chat__replay" type="button" data-chat-replay hidden>↻ Ver de novo</button>
         </div>
+
+        <!-- Enfeites arrastáveis: letras, bandeiras, um objeto de cada país e o Tico -->
+        <div class="toy toy--letter" data-drag style="--x: -3%; --y: 2%; --r: -8deg" aria-hidden="true">é</div>
+        <div class="toy toy--letter" data-drag style="--x: 84%; --y: -4%; --r: -4deg" aria-hidden="true">ñ</div>
+        <div class="toy toy--letter" data-drag style="--x: -7%; --y: 60%; --r: 5deg" aria-hidden="true">ع</div>
+        <div class="toy toy--letter" data-drag style="--x: 2%; --y: 88%; --r: 6deg" aria-hidden="true">你</div>
+
+        <img class="toy toy--flag" data-drag src="assets/flags/fr.svg" alt="" style="--x: 34%; --y: -5%; --r: -6deg">
+        <img class="toy toy--flag" data-drag src="assets/flags/it.svg" alt="" style="--x: 66%; --y: -6%; --r: 8deg">
+        <img class="toy toy--flag" data-drag src="assets/flags/es.svg" alt="" style="--x: 95%; --y: 32%; --r: 4deg">
+        <img class="toy toy--flag" data-drag src="assets/flags/en.svg" alt="" style="--x: -8%; --y: 38%; --r: -5deg">
+        <img class="toy toy--flag" data-drag src="assets/flags/zh.svg" alt="" style="--x: 42%; --y: 95%; --r: 6deg">
+        <img class="toy toy--flag" data-drag src="assets/flags/ar.svg" alt="" style="--x: 60%; --y: 96%; --r: -6deg">
+
+        <img class="toy toy--pixel px" data-drag src="assets/culture/fr-croissant.svg" alt="" style="--x: 14%; --y: -8%">
+        <img class="toy toy--pixel px" data-drag src="assets/culture/en-bigben.svg" alt="" style="--x: -10%; --y: 16%">
+        <img class="toy toy--pixel px" data-drag src="assets/culture/it-pizza.svg" alt="" style="--x: 94%; --y: 9%">
+        <img class="toy toy--pixel px" data-drag src="assets/culture/es-guitarra.svg" alt="" style="--x: 95%; --y: 52%">
+        <img class="toy toy--pixel px" data-drag src="assets/culture/zh-lanterna.svg" alt="" style="--x: -9%; --y: 76%">
+        <img class="toy toy--pixel px" data-drag src="assets/culture/ar-dallah.svg" alt="" style="--x: 22%; --y: 94%">
+
+        <img class="toy toy--tico px tico-hop" data-drag src="assets/brand/tico-reverse.svg" alt="" style="--x: 86%; --y: 80%">
+        <p class="hero__hint" aria-hidden="true">psiu: dá para arrastar as coisas</p>
       </div>
     </div>
   </section>
 
-  <section style="padding: 96px 0">
-    <div class="wrap" style="display: grid; gap: 40px">
-      <h2 class="h2 reveal" style="max-width: 640px">Tudo o que um bom professor faz, no app que você já abre.</h2>
-      <div class="feat-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px">
-        <div class="feat reveal">
-          <div class="art" style="background: #12372F">
-            <div class="sq-fix" style="width: 250px; transform: rotate(-3deg); box-shadow: 0 6px 0 #0A211C">
+  <!-- O que faz -->
+  <section class="section">
+    <span class="edge edge--left" aria-hidden="true"><b>´</b><img class="px" src="assets/topics/cafe.svg" alt=""></span>
+    <span class="edge edge--right" aria-hidden="true"><img class="px" src="assets/culture/fr-croissant.svg" alt=""><b>~</b></span>
+    <div class="wrap stack">
+      <h2 class="h2 reveal section__title">Tudo o que um bom professor faz, no app que você já abre.</h2>
+      <div class="features">
+        <article class="feature reveal" data-tilt>
+          <div class="feature__art feature__art--fix">
+            <div class="sq-fix feature__fix">
               <div class="sq-fix__head">✏️ Correção</div>
               <div class="sq-fix__line"><span class="sq-fix__was">I go</span><span aria-hidden="true">→</span><span class="sq-fix__now">I went</span></div>
               <div class="sq-fix__why">Passado de "go" é "went".</div>
             </div>
-            <div style="position: absolute; right: 26px; top: 22px; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 999px; background: #3E9B5C; color: #fff; transform: rotate(8deg)"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></div>
+            <span class="feature__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>
           </div>
-          <div class="txt"><h3>Correção na hora</h3><p>Errou? Você vê o certo e o porquê em uma frase, sem parar a conversa.</p></div>
-        </div>
-        <div class="feat reveal">
-          <div class="art" style="background: var(--mostarda-soft)">
-            <div class="mini" style="transform: translate(-46px, 10px) rotate(-10deg)">hola<small>olá</small></div>
-            <div class="mini" style="transform: translate(46px, 4px) rotate(8deg)">你好<small>nǐ hǎo</small></div>
-            <div class="mini" style="transform: rotate(-1deg)">je suis allé<small>vence hoje</small></div>
+          <div class="feature__text"><h3>Correção na hora</h3><p>Errou? Você vê o certo e o porquê em uma frase, sem parar a conversa.</p></div>
+        </article>
+
+        <article class="feature reveal" data-tilt>
+          <div class="feature__art feature__art--cards">
+            <button class="flash" type="button" data-flash style="--i: 0"><span class="flash__front">hola<small>clique para virar</small></span><span class="flash__back">olá<small>espanhol</small></span></button>
+            <button class="flash" type="button" data-flash style="--i: 1"><span class="flash__front">你好<small>clique para virar</small></span><span class="flash__back">nǐ hǎo<small>olá, em chinês</small></span></button>
+            <button class="flash" type="button" data-flash style="--i: 2"><span class="flash__front">je suis allé<small>clique para virar</small></span><span class="flash__back">eu fui<small>vence hoje</small></span></button>
           </div>
-          <div class="txt"><h3>Revisão que lembra por você</h3><p>Cada erro vira carta. O Sotaque traz de volta no dia em que você ia esquecer.</p></div>
-        </div>
-        <div class="feat reveal">
-          <div class="art" style="background: var(--success-soft)">
-            <div style="display: grid; grid-template-columns: repeat(2, 72px); gap: 16px">
-              <div class="badge" style="transform: rotate(-6deg)"><img class="px" src="assets/topic-cafe.svg" alt=""></div>
-              <div class="badge" style="transform: rotate(5deg)"><img class="px" src="assets/topic-padaria.svg" alt=""></div>
-              <div class="badge" style="transform: rotate(4deg)"><img class="px" src="assets/topic-metro.svg" alt=""></div>
-              <div class="badge" style="transform: rotate(-5deg)"><img class="px" src="assets/topic-conversa.svg" alt=""></div>
-            </div>
+          <div class="feature__text"><h3>Revisão que lembra por você</h3><p>Cada erro vira carta. O Sotaque traz de volta no dia em que você ia esquecer.</p></div>
+        </article>
+
+        <article class="feature reveal" data-tilt>
+          <div class="feature__art feature__art--missions">
+            <span class="badge" style="--r: -6deg"><img class="px" src="assets/topics/cafe.svg" alt=""><small>Pedir um café</small></span>
+            <span class="badge" style="--r: 5deg"><img class="px" src="assets/topics/padaria.svg" alt=""><small>Na padaria</small></span>
+            <span class="badge" style="--r: 4deg"><img class="px" src="assets/topics/metro.svg" alt=""><small>No metrô</small></span>
+            <span class="badge" style="--r: -5deg"><img class="px" src="assets/topics/conversa.svg" alt=""><small>Conhecer alguém</small></span>
           </div>
-          <div class="txt"><h3>Missões do dia a dia</h3><p>Pedir um café, comprar pão, pegar o metrô. Situações reais, no seu nível.</p></div>
-        </div>
+          <div class="feature__text"><h3>Missões do dia a dia</h3><p>Pedir um café, comprar pão, pegar o metrô. Situações reais, no seu nível.</p></div>
+        </article>
       </div>
     </div>
   </section>
 
-  <section id="como" style="padding: 96px 0; background: #12372F">
-    <div class="wrap" style="display: grid; gap: 48px">
-      <div style="display: flex; align-items: flex-end; justify-content: space-between">
-        <h2 class="h2 reveal" style="color: #EEF4EC">Como funciona</h2>
-        <span style="font: 600 15px/20px var(--font-text); color: #8FB3A6">Menos de um minuto para começar</span>
+  <!-- Como funciona -->
+  <section class="section section--dark" id="como">
+    <span class="edge edge--left" aria-hidden="true"><img class="px" src="assets/culture/zh-lanterna.svg" alt=""><b>^</b></span>
+    <span class="edge edge--right" aria-hidden="true"><b>ˇ</b><img class="px" src="assets/culture/ar-dallah.svg" alt=""></span>
+    <div class="wrap stack">
+      <div class="section__head">
+        <h2 class="h2 reveal">Como funciona</h2>
+        <span class="section__aside">Menos de um minuto para começar</span>
       </div>
-      <div class="steps">
-        <div class="step reveal">
-          <div class="n">1</div>
-          <div class="scene">
-            <div class="sq-msg sq-msg--learner" style="max-width: 70%">Oi!</div>
-            <div style="display: flex; align-items: flex-end; gap: 8px">
-              <img class="px" src="assets/tico.svg" alt="" width="40" height="40">
-              <div class="sq-msg sq-msg--tutor" style="max-width: 80%; font-size: 15px; line-height: 22px">Oi! Qual idioma você quer aprender?</div>
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step__n">1</span>
+          <div class="step__scene">
+            <div class="sq-msg sq-msg--learner step__oi">Oi!</div>
+            <div class="step__reply">
+              <img class="px tico-hop" src="assets/brand/tico.svg" alt="" width="40" height="40">
+              <div class="sq-msg sq-msg--tutor">Oi! Qual idioma você quer aprender?</div>
             </div>
           </div>
-          <h3>Mande um oi</h3><p>Salve o número e escreva no WhatsApp. Sem app, sem cadastro longo.</p>
-        </div>
-        <div class="step reveal">
-          <div class="n">2</div>
-          <div class="scene" style="justify-items: center">
-            <div style="display: flex; gap: 6px">
-              <span class="sq-lang__code sq-lang__code--flag" role="img" aria-label="FR"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="0.00" y="0.00" width="10.67" height="32.00" fill="#0055A4"/><rect x="10.67" y="0.00" width="10.67" height="32.00" fill="#FFFFFF"/><rect x="21.33" y="0.00" width="10.67" height="32.00" fill="#EF4135"/></svg></span><span class="sq-lang__code sq-lang__code--flag" role="img" aria-label="EN"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#012169"/><path d="M0 0L32 32M32 0L0 32" stroke="#fff" stroke-width="6"/><path d="M0 0L32 32M32 0L0 32" stroke="#C8102E" stroke-width="2"/><path d="M16 0V32M0 16H32" stroke="#fff" stroke-width="10"/><path d="M16 0V32M0 16H32" stroke="#C8102E" stroke-width="6"/></svg></span><span class="sq-lang__code sq-lang__code--flag" role="img" aria-label="ES"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="0.00" y="0.00" width="32.00" height="8.00" fill="#AA151B"/><rect x="0.00" y="8.00" width="32.00" height="16.00" fill="#F1BF00"/><rect x="0.00" y="24.00" width="32.00" height="8.00" fill="#AA151B"/></svg></span><span class="sq-lang__code sq-lang__code--flag" role="img" aria-label="IT"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="0.00" y="0.00" width="10.67" height="32.00" fill="#009246"/><rect x="10.67" y="0.00" width="10.67" height="32.00" fill="#FFFFFF"/><rect x="21.33" y="0.00" width="10.67" height="32.00" fill="#CE2B37"/></svg></span><span class="sq-lang__code sq-lang__code--flag" role="img" aria-label="ZH"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#EE1C25"/><polygon points="9.00,5.30 10.16,8.90 13.95,8.89 10.88,11.11 12.06,14.71 9.00,12.48 5.94,14.71 7.12,11.11 4.05,8.89 7.84,8.90" fill="#FFDE00"/><polygon points="16.54,5.72 15.31,5.57 14.79,6.69 14.56,5.47 13.33,5.32 14.41,4.73 14.18,3.51 15.08,4.36 16.16,3.76 15.63,4.88" fill="#FFDE00"/><polygon points="19.20,9.70 18.10,9.14 17.23,10.01 17.42,8.79 16.32,8.23 17.54,8.04 17.73,6.82 18.29,7.92 19.51,7.73 18.64,8.60" fill="#FFDE00"/><polygon points="18.58,14.60 17.82,13.62 16.66,14.05 17.35,13.02 16.59,12.05 17.78,12.39 18.47,11.37 18.51,12.60 19.70,12.94 18.54,13.36" fill="#FFDE00"/><polygon points="15.00,18.20 14.62,17.02 13.38,17.03 14.39,16.30 14.00,15.12 15.00,15.85 16.00,15.12 15.61,16.30 16.62,17.03 15.38,17.02" fill="#FFDE00"/></svg></span><span class="sq-lang__code sq-lang__code--flag" role="img" aria-label="AR"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#006C35"/><path d="M7 13q2-3 4 0t4 0 4 0 4 0 4 0" stroke="#fff" stroke-width="1.6" fill="none"/><path d="M8 19.5h15l2.5-1.2" stroke="#fff" stroke-width="1.4" fill="none"/></svg></span>
+          <h3>Mande um oi</h3>
+          <p>Salve o número e escreva no WhatsApp. Sem app, sem cadastro longo.</p>
+        </li>
+
+        <li class="step reveal">
+          <span class="step__n">2</span>
+          <div class="step__scene picker" data-picker>
+            <div class="picker__flags" role="radiogroup" aria-label="Idioma">
+              <button type="button" role="radio" aria-checked="true" data-tutor="Camille" data-face="camille"><img src="assets/flags/fr.svg" alt="Francês"></button>
+              <button type="button" role="radio" aria-checked="false" data-tutor="Sam" data-face="sam"><img src="assets/flags/en.svg" alt="Inglês"></button>
+              <button type="button" role="radio" aria-checked="false" data-tutor="Lucía" data-face="lucia"><img src="assets/flags/es.svg" alt="Espanhol"></button>
+              <button type="button" role="radio" aria-checked="false" data-tutor="Luca" data-face="luca"><img src="assets/flags/it.svg" alt="Italiano"></button>
+              <button type="button" role="radio" aria-checked="false" data-tutor="Lin" data-face="lin"><img src="assets/flags/zh.svg" alt="Chinês"></button>
+              <button type="button" role="radio" aria-checked="false" data-tutor="Layla" data-face="layla"><img src="assets/flags/ar.svg" alt="Árabe"></button>
             </div>
-            <div style="display: flex; gap: 6px"><span class="lvl">A1</span><span class="lvl on">A2</span><span class="lvl">B1</span><span class="lvl">B2</span></div>
+            <div class="picker__levels" role="radiogroup" aria-label="Nível">
+              <button type="button" role="radio" aria-checked="false">A1</button>
+              <button type="button" role="radio" aria-checked="true">A2</button>
+              <button type="button" role="radio" aria-checked="false">B1</button>
+              <button type="button" role="radio" aria-checked="false">B2</button>
+            </div>
+            <p class="picker__result" aria-live="polite"><img class="px" src="assets/tutors/camille.svg" alt="" width="28" height="28" data-picker-face><span data-picker-text>Camille te leva do A2 ao B1.</span></p>
           </div>
-          <h3>Escolha idioma e nível</h3><p>Uma conversa curta descobre onde você está e o que quer praticar.</p>
-        </div>
-        <div class="step reveal">
-          <div class="n">3</div>
-          <div class="scene" style="justify-items: center">
-            <span class="sq-streak"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 4 5 5.5 5 11a5 5 0 0 1-10 0c0-2.5 1.2-4 2.5-5 .2 2 1 3 2 3.5C11 8 11 5 12 2z"/></svg>12 dias</span>
-            <div style="display: flex; gap: 6px"><span class="dot on">✓</span><span class="dot on">✓</span><span class="dot on">✓</span><span class="dot on">✓</span><span class="dot on">✓</span><span class="dot on">✓</span><span class="dot" style="border: 2px dashed var(--line-strong)"></span></div>
+          <h3>Escolha idioma e nível</h3>
+          <p>Uma conversa curta descobre onde você está e o que quer praticar. Experimente aí em cima.</p>
+        </li>
+
+        <li class="step reveal">
+          <span class="step__n">3</span>
+          <div class="step__scene streak" data-streak>
+            <span class="sq-streak"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 4 5 5.5 5 11a5 5 0 0 1-10 0c0-2.5 1.2-4 2.5-5 .2 2 1 3 2 3.5C11 8 11 5 12 2z"/></svg><span data-streak-count>12</span> dias</span>
+            <div class="streak__week">
+              <span class="streak__day is-done">✓</span><span class="streak__day is-done">✓</span><span class="streak__day is-done">✓</span>
+              <span class="streak__day is-done">✓</span><span class="streak__day is-done">✓</span><span class="streak__day is-done">✓</span>
+              <button class="streak__day streak__today" type="button" data-streak-today aria-label="Praticar hoje"></button>
+            </div>
           </div>
-          <h3>Converse todo dia</h3><p>Texto ou áudio, 10 minutos por dia. O streak cuida do resto.</p>
-        </div>
-      </div>
+          <h3>Converse todo dia</h3>
+          <p>Texto ou áudio, 10 minutos por dia. O streak cuida do resto. Clique no dia de hoje.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
-  <section id="idiomas" style="padding: 96px 0">
-    <div class="wrap" style="display: grid; gap: 36px">
-      <div style="display: grid; gap: 10px">
+  <!-- Tutores -->
+  <section class="section" id="tutores">
+    <span class="edge edge--left" aria-hidden="true"><b>`</b><img class="px" src="assets/culture/it-pizza.svg" alt=""></span>
+    <span class="edge edge--right" aria-hidden="true"><img class="px" src="assets/culture/en-bigben.svg" alt=""><b>´</b></span>
+    <div class="wrap stack">
+      <div class="section__title">
         <h2 class="h2 reveal">Seis sotaques, seis tutores</h2>
-        <p class="lead" style="color: var(--ink-muted)">Cada idioma tem um tutor com jeito próprio de falar.</p>
+        <p class="lead section__lead">Cada idioma tem um tutor com jeito próprio de falar. Passe o mouse para ouvir.</p>
       </div>
-      <div class="tutor-grid" style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px">
-        <div class="tutor reveal"><div style="position: relative"><div class="face"><img class="px" src="assets/tutor-camille.svg" alt=""></div><span class="sq-lang__code sq-lang__code--flag" role="img" aria-label="FR"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="0.00" y="0.00" width="10.67" height="32.00" fill="#0055A4"/><rect x="10.67" y="0.00" width="10.67" height="32.00" fill="#FFFFFF"/><rect x="21.33" y="0.00" width="10.67" height="32.00" fill="#EF4135"/></svg></span></div><b>Camille</b><span class="l">Francês</span><q>Salut !</q></div>
-        <div class="tutor reveal"><div style="position: relative"><div class="face"><img class="px" src="assets/tutor-sam.svg" alt=""></div><span class="sq-lang__code sq-lang__code--flag" role="img" aria-label="EN"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#012169"/><path d="M0 0L32 32M32 0L0 32" stroke="#fff" stroke-width="6"/><path d="M0 0L32 32M32 0L0 32" stroke="#C8102E" stroke-width="2"/><path d="M16 0V32M0 16H32" stroke="#fff" stroke-width="10"/><path d="M16 0V32M0 16H32" stroke="#C8102E" stroke-width="6"/></svg></span></div><b>Sam</b><span class="l">Inglês</span><q>Hey there!</q></div>
-        <div class="tutor reveal"><div style="position: relative"><div class="face"><img class="px" src="assets/tutor-lucia.svg" alt=""></div><span class="sq-lang__code sq-lang__code--flag" role="img" aria-label="ES"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="0.00" y="0.00" width="32.00" height="8.00" fill="#AA151B"/><rect x="0.00" y="8.00" width="32.00" height="16.00" fill="#F1BF00"/><rect x="0.00" y="24.00" width="32.00" height="8.00" fill="#AA151B"/></svg></span></div><b>Lucía</b><span class="l">Espanhol</span><q>¡Hola!</q></div>
-        <div class="tutor reveal"><div style="position: relative"><div class="face"><img class="px" src="assets/tutor-luca.svg" alt=""></div><span class="sq-lang__code sq-lang__code--flag" role="img" aria-label="IT"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="0.00" y="0.00" width="10.67" height="32.00" fill="#009246"/><rect x="10.67" y="0.00" width="10.67" height="32.00" fill="#FFFFFF"/><rect x="21.33" y="0.00" width="10.67" height="32.00" fill="#CE2B37"/></svg></span></div><b>Luca</b><span class="l">Italiano</span><q>Ciao!</q></div>
-        <div class="tutor reveal"><div style="position: relative"><div class="face"><img class="px" src="assets/tutor-lin.svg" alt=""></div><span class="sq-lang__code sq-lang__code--flag" role="img" aria-label="ZH"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#EE1C25"/><polygon points="9.00,5.30 10.16,8.90 13.95,8.89 10.88,11.11 12.06,14.71 9.00,12.48 5.94,14.71 7.12,11.11 4.05,8.89 7.84,8.90" fill="#FFDE00"/><polygon points="16.54,5.72 15.31,5.57 14.79,6.69 14.56,5.47 13.33,5.32 14.41,4.73 14.18,3.51 15.08,4.36 16.16,3.76 15.63,4.88" fill="#FFDE00"/><polygon points="19.20,9.70 18.10,9.14 17.23,10.01 17.42,8.79 16.32,8.23 17.54,8.04 17.73,6.82 18.29,7.92 19.51,7.73 18.64,8.60" fill="#FFDE00"/><polygon points="18.58,14.60 17.82,13.62 16.66,14.05 17.35,13.02 16.59,12.05 17.78,12.39 18.47,11.37 18.51,12.60 19.70,12.94 18.54,13.36" fill="#FFDE00"/><polygon points="15.00,18.20 14.62,17.02 13.38,17.03 14.39,16.30 14.00,15.12 15.00,15.85 16.00,15.12 15.61,16.30 16.62,17.03 15.38,17.02" fill="#FFDE00"/></svg></span></div><b>Lin</b><span class="l">Chinês</span><q>你好！</q></div>
-        <div class="tutor reveal"><div style="position: relative"><div class="face"><img class="px" src="assets/tutor-layla.svg" alt=""></div><span class="sq-lang__code sq-lang__code--flag" role="img" aria-label="AR"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#006C35"/><path d="M7 13q2-3 4 0t4 0 4 0 4 0 4 0" stroke="#fff" stroke-width="1.6" fill="none"/><path d="M8 19.5h15l2.5-1.2" stroke="#fff" stroke-width="1.4" fill="none"/></svg></span></div><b>Layla</b><span class="l">Árabe</span><q>مرحبا!</q></div>
-      </div>
+      <ul class="tutors">
+        <li class="tutor reveal" tabindex="0"><span class="tutor__bubble" lang="fr">On discute ?</span><span class="tutor__face"><img class="px" src="assets/tutors/camille.svg" alt=""><img class="tutor__flag" src="assets/flags/fr.svg" alt=""></span><b>Camille</b><span class="tutor__lang">Francês</span><q lang="fr">Salut !</q></li>
+        <li class="tutor reveal" tabindex="0"><span class="tutor__bubble" lang="en">Shall we chat?</span><span class="tutor__face"><img class="px" src="assets/tutors/sam.svg" alt=""><img class="tutor__flag" src="assets/flags/en.svg" alt=""></span><b>Sam</b><span class="tutor__lang">Inglês</span><q lang="en">Hey there!</q></li>
+        <li class="tutor reveal" tabindex="0"><span class="tutor__bubble" lang="es">¿Charlamos?</span><span class="tutor__face"><img class="px" src="assets/tutors/lucia.svg" alt=""><img class="tutor__flag" src="assets/flags/es.svg" alt=""></span><b>Lucía</b><span class="tutor__lang">Espanhol</span><q lang="es">¡Hola!</q></li>
+        <li class="tutor reveal" tabindex="0"><span class="tutor__bubble" lang="it">Due chiacchiere?</span><span class="tutor__face"><img class="px" src="assets/tutors/luca.svg" alt=""><img class="tutor__flag" src="assets/flags/it.svg" alt=""></span><b>Luca</b><span class="tutor__lang">Italiano</span><q lang="it">Ciao!</q></li>
+        <li class="tutor reveal" tabindex="0"><span class="tutor__bubble" lang="zh">我们聊聊吧？</span><span class="tutor__face"><img class="px" src="assets/tutors/lin.svg" alt=""><img class="tutor__flag" src="assets/flags/zh.svg" alt=""></span><b>Lin</b><span class="tutor__lang">Chinês</span><q lang="zh">你好！</q></li>
+        <li class="tutor reveal" tabindex="0"><span class="tutor__bubble" lang="ar" dir="rtl">هل نتحدث؟</span><span class="tutor__face"><img class="px" src="assets/tutors/layla.svg" alt=""><img class="tutor__flag" src="assets/flags/ar.svg" alt=""></span><b>Layla</b><span class="tutor__lang">Árabe</span><q lang="ar" dir="rtl">مرحبا!</q></li>
+      </ul>
     </div>
   </section>
 
-  <section id="comecar" style="padding: 0 0 96px">
+  <!-- Chamada final -->
+  <section class="section section--cta" id="comecar">
     <div class="wrap">
-      <div class="cta reveal" style="position: relative; display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: center; padding: 48px 48px 48px 168px; border-radius: 28px; background: #F4B331; color: #12372F">
-        <img class="px tico-hop" src="assets/tico.svg" alt="" width="96" height="96" style="position: absolute; left: 44px; top: 50%; margin-top: -48px">
-        <div style="display: grid; gap: 12px">
-          <h2 class="h2 reveal">Sua primeira conversa leva um minuto.</h2>
+      <div class="cta reveal">
+        <img class="cta__tico px tico-hop" src="assets/brand/tico.svg" alt="" width="96" height="96">
+        <div>
+          <h2 class="h2">Sua primeira conversa leva um minuto.</h2>
           <p class="lead">Grátis para começar. Cancele quando quiser.</p>
         </div>
-        <a class="sq-btn sq-btn--primary" href="#" style="text-decoration: none; min-height: 60px; font-size: 18px; background: #12372F; color: #EEF4EC; box-shadow: 0 4px 0 #0A211C">Abrir no WhatsApp</a>
+        <a class="sq-btn sq-btn--primary btn-shine cta__button" href="#">Abrir no WhatsApp <span class="btn-arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
+</main>
 
-  <footer style="background: #12372F; color: #8FB3A6; padding: 40px 0">
-    <div class="wrap" style="display: flex; align-items: center; justify-content: space-between; font: 500 14px/20px var(--font-text)">
-      <img src="assets/sotaque-logo-reverse.svg" alt="Sotaque" style="height: 32px">
-      <span>Idioma em contexto. Feito no Brasil.</span>
+<footer class="footer">
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Olá</span><span lang="fr">Salut</span><span lang="en">Hello</span><span lang="es">¡Hola!</span><span lang="it">Ciao</span><span lang="zh">你好</span><span lang="ar">مرحبا</span>
+      <span>Olá</span><span lang="fr">Salut</span><span lang="en">Hello</span><span lang="es">¡Hola!</span><span lang="it">Ciao</span><span lang="zh">你好</span><span lang="ar">مرحبا</span>
     </div>
-  </footer>
-</div>
+  </div>
+
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <img src="assets/brand/sotaque-logo-reverse.svg" alt="Sotaque" width="150" height="47">
+      <p>Tutor de idiomas para brasileiros, do A1 ao B2. Idioma em contexto: você aprende conversando sobre o que gosta.</p>
+      <img class="px tico-hop footer__tico" src="assets/brand/tico-reverse.svg" alt="" width="56" height="56">
+    </div>
+
+    <nav class="footer__col" aria-label="Página">
+      <h3>Página</h3>
+      <a href="#como">Como funciona</a>
+      <a href="#tutores">Tutores</a>
+      <a href="#comecar">Começar</a>
+    </nav>
+
+    <div class="footer__col">
+      <h3>Idiomas</h3>
+      <ul class="footer__langs">
+        <li><img src="assets/flags/fr.svg" alt="">Francês</li>
+        <li><img src="assets/flags/en.svg" alt="">Inglês</li>
+        <li><img src="assets/flags/es.svg" alt="">Espanhol</li>
+        <li><img src="assets/flags/it.svg" alt="">Italiano</li>
+        <li><img src="assets/flags/zh.svg" alt="">Chinês</li>
+        <li><img src="assets/flags/ar.svg" alt="">Árabe</li>
+      </ul>
+    </div>
+
+    <nav class="footer__col" aria-label="Código aberto">
+      <h3>Código aberto</h3>
+      <a href="https://github.com/DaviAlcanfor/sotaque-app">App</a>
+      <a href="https://github.com/DaviAlcanfor/sotaque-core-api">Core API</a>
+      <a href="https://github.com/DaviAlcanfor/sotaque-agents">Tutoria</a>
+      <a href="https://github.com/DaviAlcanfor/sotaque-design-system">Design system</a>
+    </nav>
+  </div>
+
+  <div class="wrap footer__bottom">
+    <span>© 2026 Sotaque. Feito no Brasil.</span>
+    <span>Código aberto sob licença MIT. A marca é do Sotaque.</span>
+  </div>
+</footer>
+
 </body>
 </html>

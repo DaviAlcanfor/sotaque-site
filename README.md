@@ -29,9 +29,10 @@ O site do Sotaque, no ar em **https://davialcanfor.github.io/sotaque-site/**. Ho
 | Arquivo | Conteúdo |
 |---|---|
 | `index.html` | A landing |
-| `styles.css` | Tokens e componentes do design system, mais as regras para celular no fim |
-| `main.js` | Animações: o chat do topo se montando e os blocos entrando ao rolar |
-| `assets/` | Logo, Tico, tutores e ícones (SVG) |
+| `css/sotaque.css` | Tokens e componentes `sq-*`, copiados do design system (não edite aqui) |
+| `css/site.css` | O estilo da landing, por seção, com as regras de celular no fim |
+| `js/main.js` | Interações: chat que digita, links do topo que trocam de idioma, enfeites arrastáveis, cartões que inclinam e viram, escolha de idioma e nível, streak e parallax das margens |
+| `assets/` | `brand/`, `tutors/`, `topics/`, `culture/` (pixel art de cada país) e `flags/` |
 
 Sem build e sem dependências. As animações respeitam o "reduzir movimento" do aparelho.
 
