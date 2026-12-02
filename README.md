@@ -46,7 +46,7 @@ A primeira versão foi gerada da tela `screens/Landing.dc.html` do [sotaque-desi
 
 ## Deploy
 
-GitHub Pages, publicando o `main` direto: cada push atualiza o site em um ou dois minutos.
+GitHub Pages, publicando o `main` direto: cada push atualiza o site em um ou dois minutos. O Pages guarda o CSS e o JS por 10 minutos no navegador, então, ao mudar `css/` ou `js/`, aumente o `?v=` dos três links no `index.html`.
 
 ## Falta antes de divulgar
 
