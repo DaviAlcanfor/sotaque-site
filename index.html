@@ -97,38 +97,44 @@
     <div class="wrap">
       <div class="section__intro">
         <h2 class="h2">Feito para quem pensa em português.</h2>
-        <p class="lead">O tutor corrige pensando em quem vem do português. Explica cada erro numa frase, em português, e conhece as armadilhas do caminho: falsos amigos, preposições que não batem, o tom que muda a palavra.</p>
+        <p class="lead">O tutor conhece as armadilhas de quem vem do português.</p>
       </div>
-      <ul class="errors">
-        <li class="error">
-          <span class="error__lang"><img src="assets/flags/es.svg" alt="">Espanhol</span>
-          <p class="error__said" lang="es">Estoy embarazada por llegar tarde.</p>
-          <div class="sq-fix"><div class="sq-fix__line"><span class="sq-fix__was" lang="es">embarazada</span><span aria-hidden="true">→</span><span class="sq-fix__now" lang="es">avergonzada</span></div><div class="sq-fix__why">Embarazada é grávida. Envergonhada é avergonzada.</div></div>
+      <ul class="traps">
+        <li class="trap trap--sun">
+          <span class="trap__lang"><img src="assets/flags/es.svg" alt="">Espanhol</span>
+          <b class="trap__word" lang="es">embarazada</b>
+          <span class="trap__looks">parece <s>envergonhada</s></span>
+          <span class="trap__means">é <strong>grávida</strong></span>
         </li>
-        <li class="error">
-          <span class="error__lang"><img src="assets/flags/en.svg" alt="">Inglês</span>
-          <p class="error__said" lang="en">I have 25 years.</p>
-          <div class="sq-fix"><div class="sq-fix__line"><span class="sq-fix__was" lang="en">I have 25 years</span><span aria-hidden="true">→</span><span class="sq-fix__now" lang="en">I&rsquo;m 25</span></div><div class="sq-fix__why">Idade, em inglês, vem com o verbo to be.</div></div>
+        <li class="trap trap--leaf">
+          <span class="trap__lang"><img src="assets/flags/it.svg" alt="">Italiano</span>
+          <b class="trap__word" lang="it">camera</b>
+          <span class="trap__looks">parece <s>câmera</s></span>
+          <span class="trap__means">é <strong>quarto</strong></span>
         </li>
-        <li class="error">
-          <span class="error__lang"><img src="assets/flags/it.svg" alt="">Italiano</span>
-          <p class="error__said" lang="it">Ho una camera nuova per le foto.</p>
-          <div class="sq-fix"><div class="sq-fix__line"><span class="sq-fix__was" lang="it">camera</span><span aria-hidden="true">→</span><span class="sq-fix__now" lang="it">macchina fotografica</span></div><div class="sq-fix__why">Camera, em italiano, é quarto.</div></div>
+        <li class="trap trap--sky">
+          <span class="trap__lang"><img src="assets/flags/en.svg" alt="">Inglês</span>
+          <b class="trap__word" lang="en">pretend</b>
+          <span class="trap__looks">parece <s>pretender</s></span>
+          <span class="trap__means">é <strong>fingir</strong></span>
         </li>
-        <li class="error">
-          <span class="error__lang"><img src="assets/flags/fr.svg" alt="">Francês</span>
-          <p class="error__said" lang="fr">Samedi je suis allé au plage.</p>
-          <div class="sq-fix"><div class="sq-fix__line"><span class="sq-fix__was" lang="fr">au plage</span><span aria-hidden="true">→</span><span class="sq-fix__now" lang="fr">à la plage</span></div><div class="sq-fix__why">Plage é feminino: à la, e não au.</div></div>
+        <li class="trap trap--leaf">
+          <span class="trap__lang"><img src="assets/flags/fr.svg" alt="">Francês</span>
+          <b class="trap__word" lang="fr">attendre</b>
+          <span class="trap__looks">parece <s>atender</s></span>
+          <span class="trap__means">é <strong>esperar</strong></span>
         </li>
-        <li class="error">
-          <span class="error__lang"><img src="assets/flags/zh.svg" alt="">Chinês</span>
-          <p class="error__said" lang="zh">我想卖一本书。<small dir="ltr">wǒ xiǎng mài yì běn shū</small></p>
-          <div class="sq-fix"><div class="sq-fix__line"><span class="sq-fix__was" lang="zh">卖 mài</span><span aria-hidden="true">→</span><span class="sq-fix__now" lang="zh">买 mǎi</span></div><div class="sq-fix__why">Com o 4º tom é vender. Comprar é mǎi, 3º tom.</div></div>
+        <li class="trap trap--sky">
+          <span class="trap__lang"><img src="assets/flags/zh.svg" alt="">Chinês</span>
+          <b class="trap__word" lang="zh">买</b><small>mǎi, 3º tom</small>
+          <span class="trap__looks">parece <s>卖 mài</s>, que é vender</span>
+          <span class="trap__means">é <strong>comprar</strong></span>
         </li>
-        <li class="error">
-          <span class="error__lang"><img src="assets/flags/ar.svg" alt="">Árabe</span>
-          <p class="error__said" lang="ar" dir="rtl">هذه كتاب جميل.<small dir="ltr">hādhihi kitāb jamīl</small></p>
-          <div class="sq-fix"><div class="sq-fix__line"><span class="sq-fix__was" lang="ar" dir="rtl">هذه</span><span aria-hidden="true">→</span><span class="sq-fix__now" lang="ar" dir="rtl">هذا</span></div><div class="sq-fix__why">Kitāb (livro) é masculino: hādhā, e não hādhihi.</div></div>
+        <li class="trap trap--sun">
+          <span class="trap__lang"><img src="assets/flags/ar.svg" alt="">Árabe</span>
+          <b class="trap__word" lang="ar" dir="rtl">السكر</b><small>essa você já sabe</small>
+          <span class="trap__looks">soa como <em>as-sukkar</em></span>
+          <span class="trap__means">é <strong>açúcar</strong></span>
         </li>
       </ul>
     </div>
@@ -139,17 +145,39 @@
     <div class="wrap">
       <div class="section__intro">
         <h2 class="h2">Não é mais um app de idioma.</h2>
-        <p class="lead">O que costuma ser, e o que é no Sotaque.</p>
       </div>
-      <dl class="compare">
-        <div class="compare__row"><dt>Onde</dt><dd class="compare__old">Mais um app para instalar, com notificação que você ignora.</dd><dd class="compare__new">No WhatsApp que você já abre. O lembrete chega no seu horário e já traz a revisão.</dd></div>
-        <div class="compare__row"><dt>O que pratica</dt><dd class="compare__old">Frases soltas, iguais para todo mundo.</dd><dd class="compare__new">Conversa sobre o que você gosta e uma missão por dia, montada pelos seus interesses.</dd></div>
-        <div class="compare__row"><dt>Quando erra</dt><dd class="compare__old">Um X vermelho e a próxima pergunta.</dd><dd class="compare__new">O certo e o porquê, em português, sem parar a conversa.</dd></div>
-        <div class="compare__row"><dt>Revisão</dt><dd class="compare__old">Baralho pronto.</dd><dd class="compare__new">Cartões feitos dos seus próprios erros, que voltam no dia em que você ia esquecer.</dd></div>
-        <div class="compare__row"><dt>Fala</dt><dd class="compare__old">Repetir uma frase gravada.</dd><dd class="compare__new">Você manda áudio, o tutor entende e, se quiser, responde em áudio.</dd></div>
-        <div class="compare__row"><dt>Outra escrita</dt><dd class="compare__old">Romanização e pronto.</dd><dd class="compare__new">Trilha do alfabeto para árabe e chinês, três símbolos por vez, com imagem.</dd></div>
-        <div class="compare__row"><dt>Prova</dt><dd class="compare__old">Fica para um curso à parte.</dd><dd class="compare__new">Simulados de TOEFL, IELTS, DELF, DELE, CILS e HSK, com nota estimada.</dd></div>
-      </dl>
+      <ul class="perks">
+        <li class="perk">
+          <span class="perk__icon perk__icon--dark"><img class="px" src="assets/topics/conversa.svg" alt=""></span>
+          <b>No WhatsApp</b>
+          <span>Sem baixar nada.</span>
+        </li>
+        <li class="perk">
+          <span class="perk__icon perk__icon--light"><img class="px" src="assets/topics/cafe.svg" alt=""></span>
+          <b>Sobre o que você gosta</b>
+          <span>Missão do dia pelos seus interesses.</span>
+        </li>
+        <li class="perk">
+          <span class="perk__icon perk__icon--leaf"><span class="perk__glyph">✓</span></span>
+          <b>Corrige na hora</b>
+          <span>Com o porquê, em português.</span>
+        </li>
+        <li class="perk">
+          <span class="perk__icon perk__icon--light"><span class="perk__cards"><i></i><i></i><i></i></span></span>
+          <b>Revisa os seus erros</b>
+          <span>Cada erro vira uma carta.</span>
+        </li>
+        <li class="perk">
+          <span class="perk__icon perk__icon--dark"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+          <b>Fala e ouve</b>
+          <span>Áudio nos dois sentidos.</span>
+        </li>
+        <li class="perk">
+          <span class="perk__icon perk__icon--leaf"><span class="perk__glyph" lang="ar">ع</span></span>
+          <b>Outra escrita</b>
+          <span>Trilha do alfabeto árabe e chinês.</span>
+        </li>
+      </ul>
     </div>
   </section>
 
