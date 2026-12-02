@@ -37,14 +37,19 @@ for (const link of $$("[data-roll]")) {
   link.addEventListener("mouseleave", () => { clearInterval(timer); if (i) roll(0); });
 }
 
-// Blocos entram ao rolar, em cascata entre irmãos
+// Blocos entram ao rolar e saem ao passar (as demos recomeçam quando voltam)
 const reveal = new IntersectionObserver((entries) => {
-  for (const { target, isIntersecting } of entries) {
-    if (!isIntersecting) continue;
-    const siblings = $$(":scope > .reveal", target.parentElement);
-    target.style.transitionDelay = `${Math.max(0, siblings.indexOf(target)) * 90}ms`;
-    target.classList.add("is-visible");
-    reveal.unobserve(target);
+  for (const { target, isIntersecting, boundingClientRect } of entries) {
+    if (isIntersecting) {
+      const siblings = $$(":scope > .reveal", target.parentElement);
+      target.style.transitionDelay = `${Math.max(0, siblings.indexOf(target)) * 90}ms`;
+      target.classList.remove("is-above");
+      target.classList.add("is-visible");
+    } else {
+      target.style.transitionDelay = "0ms";
+      target.classList.remove("is-visible");
+      target.classList.toggle("is-above", boundingClientRect.top < 0);
+    }
   }
 }, { threshold: 0.15 });
 $$(".reveal").forEach((el) => reveal.observe(el));
@@ -54,27 +59,31 @@ const chat = document.getElementById("hero-chat");
 const steps = $$("[data-chat-step]", chat);
 const replay = chat.querySelector("[data-chat-replay]");
 const texts = steps.map((s) => s.textContent);
+let run = 0;
 
 async function playChat() {
+  const me = ++run;
   replay.hidden = true;
-  steps.forEach((s, i) => { s.classList.remove("is-visible"); if (s.dataset.chatStep === "learner") s.textContent = texts[i]; });
+  steps.forEach((s, i) => { s.className = s.className.replace(/\bis-(visible|typing|writing)\b/g, "").trim(); if (s.dataset.chatStep !== "fix") s.textContent = texts[i]; });
   for (const [i, step] of steps.entries()) {
     const kind = step.dataset.chatStep;
     if (kind === "tutor") {
-      const dots = Object.assign(document.createElement("div"), { className: "typing", innerHTML: "<i></i><i></i><i></i>" });
-      step.before(dots);
+      step.classList.add("is-visible", "is-typing");
       await wait(900);
-      dots.remove();
-      step.classList.add("is-visible");
+      step.classList.remove("is-typing");
     } else if (kind === "learner") {
+      const typed = document.createElement("span"), rest = Object.assign(document.createElement("span"), { className: "rest", textContent: texts[i] });
       step.textContent = "";
-      step.classList.add("is-visible", "caret");
-      for (const ch of texts[i]) { step.textContent += ch; await wait(38); }
-      step.classList.remove("caret");
+      step.append(typed, rest);
+      step.classList.add("is-visible", "is-writing");
+      for (const ch of texts[i]) { typed.textContent += ch; rest.textContent = rest.textContent.slice(1); await wait(38); }
+      step.classList.remove("is-writing");
+      step.textContent = texts[i];
     } else {
       step.classList.add("is-visible");
       await wait(900);
     }
+    if (me !== run) return;
     await wait(500);
   }
   replay.hidden = false;
@@ -85,46 +94,6 @@ else {
   const seen = new IntersectionObserver(([e]) => { if (e.isIntersecting) { seen.disconnect(); playChat(); } }, { threshold: 0.4 });
   seen.observe(chat);
   replay.addEventListener("click", playChat);
-}
-
-// Enfeites arrastáveis dentro da área do chat
-const area = document.querySelector("[data-drag-area]");
-const hint = area.querySelector(".hero__hint");
-for (const toy of $$("[data-drag]", area)) {
-  toy.addEventListener("dragstart", (e) => e.preventDefault());
-  toy.addEventListener("pointerdown", (e) => {
-    e.preventDefault();
-    toy.setPointerCapture(e.pointerId);
-    toy.classList.add("is-dragging");
-    const box = area.getBoundingClientRect(), r = toy.getBoundingClientRect(), pad = 40;
-    const dx0 = parseFloat(toy.style.getPropertyValue("--dx")) || 0;
-    const dy0 = parseFloat(toy.style.getPropertyValue("--dy")) || 0;
-    const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
-    const move = (m) => {
-      const dx = clamp(m.clientX - e.clientX, box.left - pad - r.left, box.right + pad - r.right);
-      const dy = clamp(m.clientY - e.clientY, box.top - pad - r.top, box.bottom + pad - r.bottom);
-      toy.style.setProperty("--dx", `${dx0 + dx}px`);
-      toy.style.setProperty("--dy", `${dy0 + dy}px`);
-    };
-    const up = () => {
-      toy.classList.remove("is-dragging");
-      toy.removeEventListener("pointermove", move);
-      if (hint) hint.style.opacity = "0";
-    };
-    toy.addEventListener("pointermove", move);
-    toy.addEventListener("pointerup", up, { once: true });
-    toy.addEventListener("pointercancel", up, { once: true });
-  });
-}
-
-// Cartões que inclinam com o mouse
-if (!calm) for (const card of $$("[data-tilt]")) {
-  card.addEventListener("pointermove", (e) => {
-    const r = card.getBoundingClientRect();
-    card.style.setProperty("--ry", `${((e.clientX - r.left) / r.width - 0.5) * 10}deg`);
-    card.style.setProperty("--rx", `${((e.clientY - r.top) / r.height - 0.5) * -10}deg`);
-  });
-  card.addEventListener("pointerleave", () => { card.style.removeProperty("--rx"); card.style.removeProperty("--ry"); });
 }
 
 // Flashcards viram no clique
@@ -163,20 +132,3 @@ today.addEventListener("click", () => {
   count.textContent = done ? "13" : "12";
   today.setAttribute("aria-label", done ? "Praticado hoje" : "Praticar hoje");
 });
-
-// Arte das margens: um parallax leve nas telas largas
-const edges = $$(".edge");
-if (!calm && edges.length) {
-  let ticking = false;
-  addEventListener("scroll", () => {
-    if (ticking) return;
-    ticking = true;
-    requestAnimationFrame(() => {
-      for (const edge of edges) {
-        const r = edge.parentElement.getBoundingClientRect();
-        edge.style.setProperty("--parallax", `${(r.top + r.height / 2 - innerHeight / 2) * -0.15}px`);
-      }
-      ticking = false;
-    });
-  }, { passive: true });
-}

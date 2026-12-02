@@ -31,8 +31,8 @@ O site do Sotaque, no ar em **https://davialcanfor.github.io/sotaque-site/**. Ho
 | `index.html` | A landing |
 | `css/sotaque.css` | Tokens e componentes `sq-*`, copiados do design system (não edite aqui) |
 | `css/site.css` | O estilo da landing, por seção, com as regras de celular no fim |
-| `js/main.js` | Interações: chat que digita, links do topo que trocam de idioma, enfeites arrastáveis, cartões que inclinam e viram, escolha de idioma e nível, streak e parallax das margens |
-| `assets/` | `brand/`, `tutors/`, `topics/`, `culture/` (pixel art de cada país) e `flags/` |
+| `js/main.js` | Interações: chat que digita, links do topo que trocam de idioma, cartas que viram, escolha de idioma e nível, streak e as seções que entram e saem ao rolar |
+| `assets/` | `brand/`, `tutors/`, `topics/`, `culture/` (pixel art de cada país, ainda sem uso na página) e `flags/` |
 
 Sem build e sem dependências. As animações respeitam o "reduzir movimento" do aparelho.
 

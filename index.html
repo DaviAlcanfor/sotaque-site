@@ -53,7 +53,7 @@
         </div>
       </div>
 
-      <div class="hero__art" data-drag-area>
+      <div class="hero__art">
         <div class="chat" id="hero-chat" aria-label="Exemplo de conversa com a Camille">
           <div class="chat__head">
             <img class="px" src="assets/tutors/camille.svg" alt="" width="40" height="40">
@@ -74,77 +74,70 @@
           <button class="chat__replay" type="button" data-chat-replay hidden>↻ Ver de novo</button>
         </div>
 
-        <!-- Enfeites arrastáveis: letras, bandeiras, um objeto de cada país e o Tico -->
-        <div class="toy toy--letter" data-drag style="--x: -3%; --y: 2%; --r: -8deg" aria-hidden="true">é</div>
-        <div class="toy toy--letter" data-drag style="--x: 84%; --y: -4%; --r: -4deg" aria-hidden="true">ñ</div>
-        <div class="toy toy--letter" data-drag style="--x: -7%; --y: 60%; --r: 5deg" aria-hidden="true">ع</div>
-        <div class="toy toy--letter" data-drag style="--x: 2%; --y: 88%; --r: 6deg" aria-hidden="true">你</div>
-
-        <img class="toy toy--flag" data-drag src="assets/flags/fr.svg" alt="" style="--x: 34%; --y: -5%; --r: -6deg">
-        <img class="toy toy--flag" data-drag src="assets/flags/it.svg" alt="" style="--x: 66%; --y: -6%; --r: 8deg">
-        <img class="toy toy--flag" data-drag src="assets/flags/es.svg" alt="" style="--x: 95%; --y: 32%; --r: 4deg">
-        <img class="toy toy--flag" data-drag src="assets/flags/en.svg" alt="" style="--x: -8%; --y: 38%; --r: -5deg">
-        <img class="toy toy--flag" data-drag src="assets/flags/zh.svg" alt="" style="--x: 42%; --y: 95%; --r: 6deg">
-        <img class="toy toy--flag" data-drag src="assets/flags/ar.svg" alt="" style="--x: 60%; --y: 96%; --r: -6deg">
-
-        <img class="toy toy--pixel px" data-drag src="assets/culture/fr-croissant.svg" alt="" style="--x: 14%; --y: -8%">
-        <img class="toy toy--pixel px" data-drag src="assets/culture/en-bigben.svg" alt="" style="--x: -10%; --y: 16%">
-        <img class="toy toy--pixel px" data-drag src="assets/culture/it-pizza.svg" alt="" style="--x: 94%; --y: 9%">
-        <img class="toy toy--pixel px" data-drag src="assets/culture/es-guitarra.svg" alt="" style="--x: 95%; --y: 52%">
-        <img class="toy toy--pixel px" data-drag src="assets/culture/zh-lanterna.svg" alt="" style="--x: -9%; --y: 76%">
-        <img class="toy toy--pixel px" data-drag src="assets/culture/ar-dallah.svg" alt="" style="--x: 22%; --y: 94%">
-
-        <img class="toy toy--tico px tico-hop" data-drag src="assets/brand/tico-reverse.svg" alt="" style="--x: 86%; --y: 80%">
-        <p class="hero__hint" aria-hidden="true">psiu: dá para arrastar as coisas</p>
+        <img class="hero__tico px tico-hop" src="assets/brand/tico-reverse.svg" alt="" width="96" height="96">
       </div>
     </div>
   </section>
 
-  <!-- O que faz -->
-  <section class="section">
-    <span class="edge edge--left" aria-hidden="true"><b>´</b><img class="px" src="assets/topics/cafe.svg" alt=""></span>
-    <span class="edge edge--right" aria-hidden="true"><img class="px" src="assets/culture/fr-croissant.svg" alt=""><b>~</b></span>
-    <div class="wrap stack">
-      <h2 class="h2 reveal section__title">Tudo o que um bom professor faz, no app que você já abre.</h2>
-      <div class="features">
-        <article class="feature reveal" data-tilt>
-          <div class="feature__art feature__art--fix">
-            <div class="sq-fix feature__fix">
-              <div class="sq-fix__head">✏️ Correção</div>
-              <div class="sq-fix__line"><span class="sq-fix__was">I go</span><span aria-hidden="true">→</span><span class="sq-fix__now">I went</span></div>
-              <div class="sq-fix__why">Passado de "go" é "went".</div>
-            </div>
-            <span class="feature__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>
+  <!-- O que faz: uma seção por ideia, cada uma com sua demo -->
+  <section class="band band--light" style="--prev: var(--floresta); --blob: var(--mostarda-soft)">
+    <div class="wrap row">
+      <div class="row__text reveal">
+        <h2 class="h2">Errou? Você vê o certo na hora.</h2>
+        <p class="lead">Uma frase mostra o que mudar e por quê, sem parar a conversa. Você aprende no momento em que o erro acontece.</p>
+      </div>
+      <div class="row__art stage reveal" aria-label="Exemplo: I go virando I went">
+        <div class="demo">
+          <div class="sq-msg sq-msg--learner demo__msg">I go to the cinema yesterday.</div>
+          <div class="sq-fix demo__fix">
+            <div class="sq-fix__head">✏️ Correção</div>
+            <div class="sq-fix__line"><span class="sq-fix__was">I go</span><span aria-hidden="true">→</span><span class="sq-fix__now">I went</span></div>
+            <div class="sq-fix__why">Passado de "go" é "went".</div>
           </div>
-          <div class="feature__text"><h3>Correção na hora</h3><p>Errou? Você vê o certo e o porquê em uma frase, sem parar a conversa.</p></div>
-        </article>
+          <span class="demo__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <article class="feature reveal" data-tilt>
-          <div class="feature__art feature__art--cards">
-            <button class="flash" type="button" data-flash style="--i: 0"><span class="flash__front">hola<small>clique para virar</small></span><span class="flash__back">olá<small>espanhol</small></span></button>
-            <button class="flash" type="button" data-flash style="--i: 1"><span class="flash__front">你好<small>clique para virar</small></span><span class="flash__back">nǐ hǎo<small>olá, em chinês</small></span></button>
-            <button class="flash" type="button" data-flash style="--i: 2"><span class="flash__front">je suis allé<small>clique para virar</small></span><span class="flash__back">eu fui<small>vence hoje</small></span></button>
-          </div>
-          <div class="feature__text"><h3>Revisão que lembra por você</h3><p>Cada erro vira carta. O Sotaque traz de volta no dia em que você ia esquecer.</p></div>
-        </article>
+  <section class="band band--sun" style="--prev: var(--bg); --blob: var(--mostarda)">
+    <div class="wrap row row--flip">
+      <div class="row__text reveal">
+        <h2 class="h2">Revisão que lembra por você.</h2>
+        <p class="lead">Cada erro vira uma carta e volta no dia em que você ia esquecer. A cada acerto, a próxima visita demora mais.</p>
+      </div>
+      <div class="row__art stage reveal">
+        <div class="deck">
+          <button class="flash" type="button" data-flash style="--i: 0"><span class="flash__front">hola<small>clique para virar</small></span><span class="flash__back">olá<small>espanhol</small></span></button>
+          <button class="flash" type="button" data-flash style="--i: 1"><span class="flash__front">你好<small>clique para virar</small></span><span class="flash__back">nǐ hǎo<small>olá, em chinês</small></span></button>
+          <button class="flash" type="button" data-flash style="--i: 2"><span class="flash__front">je suis allé<small>clique para virar</small></span><span class="flash__back">eu fui<small>vence hoje</small></span></button>
+        </div>
+        <ol class="spaced" aria-label="Intervalos de revisão">
+          <li>hoje</li><li>1 dia</li><li>3 dias</li><li>1 semana</li>
+        </ol>
+      </div>
+    </div>
+  </section>
 
-        <article class="feature reveal" data-tilt>
-          <div class="feature__art feature__art--missions">
-            <span class="badge" style="--r: -6deg"><img class="px" src="assets/topics/cafe.svg" alt=""><small>Pedir um café</small></span>
-            <span class="badge" style="--r: 5deg"><img class="px" src="assets/topics/padaria.svg" alt=""><small>Na padaria</small></span>
-            <span class="badge" style="--r: 4deg"><img class="px" src="assets/topics/metro.svg" alt=""><small>No metrô</small></span>
-            <span class="badge" style="--r: -5deg"><img class="px" src="assets/topics/conversa.svg" alt=""><small>Conhecer alguém</small></span>
-          </div>
-          <div class="feature__text"><h3>Missões do dia a dia</h3><p>Pedir um café, comprar pão, pegar o metrô. Situações reais, no seu nível.</p></div>
-        </article>
+  <section class="band band--leaf" style="--prev: var(--mostarda-soft); --blob: var(--surface)">
+    <div class="wrap row">
+      <div class="row__text reveal">
+        <h2 class="h2">Missões do dia a dia.</h2>
+        <p class="lead">Pedir um café, comprar pão, pegar o metrô. Você pratica as situações que vai viver de verdade, no seu nível.</p>
+      </div>
+      <div class="row__art stage reveal">
+        <ol class="path">
+          <li class="is-done" style="--o: 0"><span class="path__node"><img class="px" src="assets/topics/cafe.svg" alt=""></span><b>Pedir um café</b></li>
+          <li class="is-now" style="--o: 1"><span class="path__node"><img class="px" src="assets/topics/padaria.svg" alt=""></span><b>Na padaria</b></li>
+          <li style="--o: 0"><span class="path__node"><img class="px" src="assets/topics/metro.svg" alt=""></span><b>No metrô</b></li>
+          <li style="--o: -1"><span class="path__node"><img class="px" src="assets/topics/conversa.svg" alt=""></span><b>Conhecer alguém</b></li>
+        </ol>
       </div>
     </div>
   </section>
 
   <!-- Como funciona -->
-  <section class="section section--dark" id="como">
-    <span class="edge edge--left" aria-hidden="true"><img class="px" src="assets/culture/zh-lanterna.svg" alt=""><b>^</b></span>
-    <span class="edge edge--right" aria-hidden="true"><b>ˇ</b><img class="px" src="assets/culture/ar-dallah.svg" alt=""></span>
+  <section class="band band--dark" id="como" style="--prev: var(--success-soft)">
     <div class="wrap stack">
       <div class="section__head">
         <h2 class="h2 reveal">Como funciona</h2>
@@ -205,9 +198,7 @@
   </section>
 
   <!-- Tutores -->
-  <section class="section" id="tutores">
-    <span class="edge edge--left" aria-hidden="true"><b>`</b><img class="px" src="assets/culture/it-pizza.svg" alt=""></span>
-    <span class="edge edge--right" aria-hidden="true"><img class="px" src="assets/culture/en-bigben.svg" alt=""><b>´</b></span>
+  <section class="band band--light" id="tutores" style="--prev: var(--floresta)">
     <div class="wrap stack">
       <div class="section__title">
         <h2 class="h2 reveal">Seis sotaques, seis tutores</h2>
@@ -225,7 +216,7 @@
   </section>
 
   <!-- Chamada final -->
-  <section class="section section--cta" id="comecar">
+  <section class="band band--sun cta-band" id="comecar" style="--prev: var(--bg)">
     <div class="wrap">
       <div class="cta reveal">
         <img class="cta__tico px tico-hop" src="assets/brand/tico.svg" alt="" width="96" height="96">
@@ -239,11 +230,11 @@
   </section>
 </main>
 
-<footer class="footer">
+<footer class="footer" style="--prev: var(--mostarda)">
   <div class="marquee" aria-hidden="true">
     <div class="marquee__track">
-      <span>Olá</span><span lang="fr">Salut</span><span lang="en">Hello</span><span lang="es">¡Hola!</span><span lang="it">Ciao</span><span lang="zh">你好</span><span lang="ar">مرحبا</span>
-      <span>Olá</span><span lang="fr">Salut</span><span lang="en">Hello</span><span lang="es">¡Hola!</span><span lang="it">Ciao</span><span lang="zh">你好</span><span lang="ar">مرحبا</span>
+      <div class="marquee__set"><span>Olá</span><span lang="fr">Salut</span><span lang="en">Hello</span><span lang="es">¡Hola!</span><span lang="it">Ciao</span><span lang="zh">你好</span><span lang="ar">مرحبا</span><span>Olá</span><span lang="fr">Salut</span><span lang="en">Hello</span><span lang="es">¡Hola!</span><span lang="it">Ciao</span><span lang="zh">你好</span><span lang="ar">مرحبا</span></div>
+      <div class="marquee__set"><span>Olá</span><span lang="fr">Salut</span><span lang="en">Hello</span><span lang="es">¡Hola!</span><span lang="it">Ciao</span><span lang="zh">你好</span><span lang="ar">مرحبا</span><span>Olá</span><span lang="fr">Salut</span><span lang="en">Hello</span><span lang="es">¡Hola!</span><span lang="it">Ciao</span><span lang="zh">你好</span><span lang="ar">مرحبا</span></div>
     </div>
   </div>
 
