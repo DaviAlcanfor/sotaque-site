@@ -37,23 +37,6 @@ for (const link of $$("[data-roll]")) {
   link.addEventListener("mouseleave", () => { clearInterval(timer); if (i) roll(0); });
 }
 
-// Blocos entram ao rolar e saem ao passar (as demos recomeçam quando voltam)
-const reveal = new IntersectionObserver((entries) => {
-  for (const { target, isIntersecting, boundingClientRect } of entries) {
-    if (isIntersecting) {
-      const siblings = $$(":scope > .reveal", target.parentElement);
-      target.style.transitionDelay = `${Math.max(0, siblings.indexOf(target)) * 90}ms`;
-      target.classList.remove("is-above");
-      target.classList.add("is-visible");
-    } else {
-      target.style.transitionDelay = "0ms";
-      target.classList.remove("is-visible");
-      target.classList.toggle("is-above", boundingClientRect.top < 0);
-    }
-  }
-}, { threshold: 0.15 });
-$$(".reveal").forEach((el) => reveal.observe(el));
-
 // Chat do topo: a tutora "digita", o aluno escreve letra a letra
 const chat = document.getElementById("hero-chat");
 const steps = $$("[data-chat-step]", chat);
@@ -95,9 +78,6 @@ else {
   seen.observe(chat);
   replay.addEventListener("click", playChat);
 }
-
-// Flashcards viram no clique
-$$("[data-flash]").forEach((f) => f.addEventListener("click", () => f.classList.toggle("is-flipped")));
 
 // Escolha de idioma e nível
 const picker = document.querySelector("[data-picker]");

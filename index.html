@@ -74,82 +74,99 @@
           <button class="chat__replay" type="button" data-chat-replay hidden>↻ Ver de novo</button>
         </div>
 
-        <img class="hero__tico px tico-hop" src="assets/brand/tico-reverse.svg" alt="" width="96" height="96">
+        <!-- Enfeites parados em volta do chat: bandeiras e um objeto de cada país -->
+        <img class="deco deco--flag" src="assets/flags/fr.svg" alt="" style="--x: 30%; --y: -3%; --r: -6deg">
+        <img class="deco deco--flag" src="assets/flags/it.svg" alt="" style="--x: 70%; --y: -4%; --r: 8deg">
+        <img class="deco deco--flag" src="assets/flags/es.svg" alt="" style="--x: 97%; --y: 30%; --r: 4deg">
+        <img class="deco deco--flag" src="assets/flags/en.svg" alt="" style="--x: -2%; --y: 42%; --r: -5deg">
+        <img class="deco deco--flag" src="assets/flags/zh.svg" alt="" style="--x: 38%; --y: 98%; --r: 6deg">
+        <img class="deco deco--flag" src="assets/flags/ar.svg" alt="" style="--x: 62%; --y: 99%; --r: -6deg">
+        <img class="deco deco--pixel px" src="assets/culture/fr-croissant.svg" alt="" style="--x: 10%; --y: -2%">
+        <img class="deco deco--pixel px" src="assets/culture/it-pizza.svg" alt="" style="--x: 94%; --y: 7%">
+        <img class="deco deco--pixel px" src="assets/culture/en-bigben.svg" alt="" style="--x: -3%; --y: 16%">
+        <img class="deco deco--pixel px" src="assets/culture/es-guitarra.svg" alt="" style="--x: 98%; --y: 56%">
+        <img class="deco deco--pixel px" src="assets/culture/zh-lanterna.svg" alt="" style="--x: -2%; --y: 74%">
+        <img class="deco deco--pixel px" src="assets/culture/ar-dallah.svg" alt="" style="--x: 16%; --y: 97%">
+        <img class="deco deco--tico px" src="assets/brand/tico-reverse.svg" alt="" style="--x: 90%; --y: 88%">
       </div>
     </div>
   </section>
 
-  <!-- O que faz: uma seção por ideia, cada uma com sua demo -->
-  <section class="band band--light" style="--prev: var(--floresta); --blob: var(--mostarda-soft)" data-cut="arc">
-    <div class="wrap row">
-      <div class="row__text reveal">
-        <h2 class="h2">Errou? Você vê o certo na hora.</h2>
-        <p class="lead">Uma frase mostra o que mudar e por quê, sem parar a conversa. Você aprende no momento em que o erro acontece.</p>
+  <!-- Feito para brasileiro -->
+  <section class="band band--light" id="erros">
+    <div class="wrap">
+      <div class="section__intro">
+        <h2 class="h2">Feito para quem pensa em português.</h2>
+        <p class="lead">O tutor corrige pensando em quem vem do português. Explica cada erro numa frase, em português, e conhece as armadilhas do caminho: falsos amigos, preposições que não batem, o tom que muda a palavra.</p>
       </div>
-      <div class="row__art stage reveal" aria-label="Exemplo: I go virando I went">
-        <div class="demo">
-          <div class="sq-msg sq-msg--learner demo__msg">I go to the cinema yesterday.</div>
-          <div class="sq-fix demo__fix">
-            <div class="sq-fix__head">✏️ Correção</div>
-            <div class="sq-fix__line"><span class="sq-fix__was">I go</span><span aria-hidden="true">→</span><span class="sq-fix__now">I went</span></div>
-            <div class="sq-fix__why">Passado de "go" é "went".</div>
-          </div>
-          <span class="demo__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>
-        </div>
-      </div>
+      <ul class="errors">
+        <li class="error">
+          <span class="error__lang"><img src="assets/flags/es.svg" alt="">Espanhol</span>
+          <p class="error__said" lang="es">Estoy embarazada por llegar tarde.</p>
+          <div class="sq-fix"><div class="sq-fix__line"><span class="sq-fix__was" lang="es">embarazada</span><span aria-hidden="true">→</span><span class="sq-fix__now" lang="es">avergonzada</span></div><div class="sq-fix__why">Embarazada é grávida. Envergonhada é avergonzada.</div></div>
+        </li>
+        <li class="error">
+          <span class="error__lang"><img src="assets/flags/en.svg" alt="">Inglês</span>
+          <p class="error__said" lang="en">I have 25 years.</p>
+          <div class="sq-fix"><div class="sq-fix__line"><span class="sq-fix__was" lang="en">I have 25 years</span><span aria-hidden="true">→</span><span class="sq-fix__now" lang="en">I&rsquo;m 25</span></div><div class="sq-fix__why">Idade, em inglês, vem com o verbo to be.</div></div>
+        </li>
+        <li class="error">
+          <span class="error__lang"><img src="assets/flags/it.svg" alt="">Italiano</span>
+          <p class="error__said" lang="it">Ho una camera nuova per le foto.</p>
+          <div class="sq-fix"><div class="sq-fix__line"><span class="sq-fix__was" lang="it">camera</span><span aria-hidden="true">→</span><span class="sq-fix__now" lang="it">macchina fotografica</span></div><div class="sq-fix__why">Camera, em italiano, é quarto.</div></div>
+        </li>
+        <li class="error">
+          <span class="error__lang"><img src="assets/flags/fr.svg" alt="">Francês</span>
+          <p class="error__said" lang="fr">Samedi je suis allé au plage.</p>
+          <div class="sq-fix"><div class="sq-fix__line"><span class="sq-fix__was" lang="fr">au plage</span><span aria-hidden="true">→</span><span class="sq-fix__now" lang="fr">à la plage</span></div><div class="sq-fix__why">Plage é feminino: à la, e não au.</div></div>
+        </li>
+        <li class="error">
+          <span class="error__lang"><img src="assets/flags/zh.svg" alt="">Chinês</span>
+          <p class="error__said" lang="zh">我想卖一本书。<small dir="ltr">wǒ xiǎng mài yì běn shū</small></p>
+          <div class="sq-fix"><div class="sq-fix__line"><span class="sq-fix__was" lang="zh">卖 mài</span><span aria-hidden="true">→</span><span class="sq-fix__now" lang="zh">买 mǎi</span></div><div class="sq-fix__why">Com o 4º tom é vender. Comprar é mǎi, 3º tom.</div></div>
+        </li>
+        <li class="error">
+          <span class="error__lang"><img src="assets/flags/ar.svg" alt="">Árabe</span>
+          <p class="error__said" lang="ar" dir="rtl">هذه كتاب جميل.<small dir="ltr">hādhihi kitāb jamīl</small></p>
+          <div class="sq-fix"><div class="sq-fix__line"><span class="sq-fix__was" lang="ar" dir="rtl">هذه</span><span aria-hidden="true">→</span><span class="sq-fix__now" lang="ar" dir="rtl">هذا</span></div><div class="sq-fix__why">Kitāb (livro) é masculino: hādhā, e não hādhihi.</div></div>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <section class="band band--sun" style="--prev: var(--bg); --blob: var(--mostarda)" data-cut="slant">
-    <div class="wrap row row--flip">
-      <div class="row__text reveal">
-        <h2 class="h2">Revisão que lembra por você.</h2>
-        <p class="lead">Cada erro vira uma carta e volta no dia em que você ia esquecer. A cada acerto, a próxima visita demora mais.</p>
+  <!-- O que muda -->
+  <section class="band band--sun" id="diferente">
+    <div class="wrap">
+      <div class="section__intro">
+        <h2 class="h2">Não é mais um app de idioma.</h2>
+        <p class="lead">O que costuma ser, e o que é no Sotaque.</p>
       </div>
-      <div class="row__art stage reveal">
-        <div class="deck">
-          <button class="flash" type="button" data-flash style="--i: 0"><span class="flash__front">hola<small>clique para virar</small></span><span class="flash__back">olá<small>espanhol</small></span></button>
-          <button class="flash" type="button" data-flash style="--i: 1"><span class="flash__front">你好<small>clique para virar</small></span><span class="flash__back">nǐ hǎo<small>olá, em chinês</small></span></button>
-          <button class="flash" type="button" data-flash style="--i: 2"><span class="flash__front">je suis allé<small>clique para virar</small></span><span class="flash__back">eu fui<small>vence hoje</small></span></button>
-        </div>
-        <ol class="spaced" aria-label="Intervalos de revisão">
-          <li>hoje</li><li>1 dia</li><li>3 dias</li><li>1 semana</li>
-        </ol>
-      </div>
-    </div>
-  </section>
-
-  <section class="band band--leaf" style="--prev: var(--mostarda-soft); --blob: var(--surface)" data-cut="steps">
-    <div class="wrap row">
-      <div class="row__text reveal">
-        <h2 class="h2">Missões do dia a dia.</h2>
-        <p class="lead">Pedir um café, comprar pão, pegar o metrô. Você pratica as situações que vai viver de verdade, no seu nível.</p>
-      </div>
-      <div class="row__art stage reveal">
-        <ol class="path">
-          <li class="is-done" style="--o: 0"><span class="path__node"><img class="px" src="assets/topics/cafe.svg" alt=""></span><b>Pedir um café</b></li>
-          <li class="is-now" style="--o: 1"><span class="path__node"><img class="px" src="assets/topics/padaria.svg" alt=""></span><b>Na padaria</b></li>
-          <li style="--o: 0"><span class="path__node"><img class="px" src="assets/topics/metro.svg" alt=""></span><b>No metrô</b></li>
-          <li style="--o: -1"><span class="path__node"><img class="px" src="assets/topics/conversa.svg" alt=""></span><b>Conhecer alguém</b></li>
-        </ol>
-      </div>
+      <dl class="compare">
+        <div class="compare__row"><dt>Onde</dt><dd class="compare__old">Mais um app para instalar, com notificação que você ignora.</dd><dd class="compare__new">No WhatsApp que você já abre. O lembrete chega no seu horário e já traz a revisão.</dd></div>
+        <div class="compare__row"><dt>O que pratica</dt><dd class="compare__old">Frases soltas, iguais para todo mundo.</dd><dd class="compare__new">Conversa sobre o que você gosta e uma missão por dia, montada pelos seus interesses.</dd></div>
+        <div class="compare__row"><dt>Quando erra</dt><dd class="compare__old">Um X vermelho e a próxima pergunta.</dd><dd class="compare__new">O certo e o porquê, em português, sem parar a conversa.</dd></div>
+        <div class="compare__row"><dt>Revisão</dt><dd class="compare__old">Baralho pronto.</dd><dd class="compare__new">Cartões feitos dos seus próprios erros, que voltam no dia em que você ia esquecer.</dd></div>
+        <div class="compare__row"><dt>Fala</dt><dd class="compare__old">Repetir uma frase gravada.</dd><dd class="compare__new">Você manda áudio, o tutor entende e, se quiser, responde em áudio.</dd></div>
+        <div class="compare__row"><dt>Outra escrita</dt><dd class="compare__old">Romanização e pronto.</dd><dd class="compare__new">Trilha do alfabeto para árabe e chinês, três símbolos por vez, com imagem.</dd></div>
+        <div class="compare__row"><dt>Prova</dt><dd class="compare__old">Fica para um curso à parte.</dd><dd class="compare__new">Simulados de TOEFL, IELTS, DELF, DELE, CILS e HSK, com nota estimada.</dd></div>
+      </dl>
     </div>
   </section>
 
   <!-- Como funciona -->
-  <section class="band band--dark" id="como" style="--prev: var(--success-soft)" data-cut="tooth">
+  <section class="band band--dark" id="como">
     <div class="wrap stack">
       <div class="section__head">
-        <h2 class="h2 reveal">Como funciona</h2>
+        <h2 class="h2">Como funciona</h2>
         <span class="section__aside">Menos de um minuto para começar</span>
       </div>
       <ol class="steps">
-        <li class="step reveal">
+        <li class="step">
           <span class="step__n">1</span>
           <div class="step__scene">
             <div class="sq-msg sq-msg--learner step__oi">Oi!</div>
             <div class="step__reply">
-              <img class="px tico-hop" src="assets/brand/tico.svg" alt="" width="40" height="40">
+              <img class="px" src="assets/brand/tico.svg" alt="" width="40" height="40">
               <div class="sq-msg sq-msg--tutor">Oi! Qual idioma você quer aprender?</div>
             </div>
           </div>
@@ -157,7 +174,7 @@
           <p>Salve o número e escreva no WhatsApp. Sem app, sem cadastro longo.</p>
         </li>
 
-        <li class="step reveal">
+        <li class="step">
           <span class="step__n">2</span>
           <div class="step__scene picker" data-picker>
             <div class="picker__flags" role="radiogroup" aria-label="Idioma">
@@ -180,7 +197,7 @@
           <p>Uma conversa curta descobre onde você está e o que quer praticar. Experimente aí em cima.</p>
         </li>
 
-        <li class="step reveal">
+        <li class="step">
           <span class="step__n">3</span>
           <div class="step__scene streak" data-streak>
             <span class="sq-streak"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 4 5 5.5 5 11a5 5 0 0 1-10 0c0-2.5 1.2-4 2.5-5 .2 2 1 3 2 3.5C11 8 11 5 12 2z"/></svg><span data-streak-count>12</span> dias</span>
@@ -198,28 +215,28 @@
   </section>
 
   <!-- Tutores -->
-  <section class="band band--light" id="tutores" style="--prev: var(--floresta)" data-cut="slant-r">
+  <section class="band band--light" id="tutores">
     <div class="wrap stack">
       <div class="section__title">
-        <h2 class="h2 reveal">Seis sotaques, seis tutores</h2>
+        <h2 class="h2">Seis sotaques, seis tutores</h2>
         <p class="lead section__lead">Cada idioma tem um tutor com jeito próprio de falar. Passe o mouse para ouvir.</p>
       </div>
       <ul class="tutors">
-        <li class="tutor reveal" tabindex="0"><span class="tutor__bubble" lang="fr">On discute ?</span><span class="tutor__face"><img class="px" src="assets/tutors/camille.svg" alt=""><img class="tutor__flag" src="assets/flags/fr.svg" alt=""></span><b>Camille</b><span class="tutor__lang">Francês</span><q lang="fr">Salut !</q></li>
-        <li class="tutor reveal" tabindex="0"><span class="tutor__bubble" lang="en">Shall we chat?</span><span class="tutor__face"><img class="px" src="assets/tutors/sam.svg" alt=""><img class="tutor__flag" src="assets/flags/en.svg" alt=""></span><b>Sam</b><span class="tutor__lang">Inglês</span><q lang="en">Hey there!</q></li>
-        <li class="tutor reveal" tabindex="0"><span class="tutor__bubble" lang="es">¿Charlamos?</span><span class="tutor__face"><img class="px" src="assets/tutors/lucia.svg" alt=""><img class="tutor__flag" src="assets/flags/es.svg" alt=""></span><b>Lucía</b><span class="tutor__lang">Espanhol</span><q lang="es">¡Hola!</q></li>
-        <li class="tutor reveal" tabindex="0"><span class="tutor__bubble" lang="it">Due chiacchiere?</span><span class="tutor__face"><img class="px" src="assets/tutors/luca.svg" alt=""><img class="tutor__flag" src="assets/flags/it.svg" alt=""></span><b>Luca</b><span class="tutor__lang">Italiano</span><q lang="it">Ciao!</q></li>
-        <li class="tutor reveal" tabindex="0"><span class="tutor__bubble" lang="zh">我们聊聊吧？</span><span class="tutor__face"><img class="px" src="assets/tutors/lin.svg" alt=""><img class="tutor__flag" src="assets/flags/zh.svg" alt=""></span><b>Lin</b><span class="tutor__lang">Chinês</span><q lang="zh">你好！</q></li>
-        <li class="tutor reveal" tabindex="0"><span class="tutor__bubble" lang="ar" dir="rtl">هل نتحدث؟</span><span class="tutor__face"><img class="px" src="assets/tutors/layla.svg" alt=""><img class="tutor__flag" src="assets/flags/ar.svg" alt=""></span><b>Layla</b><span class="tutor__lang">Árabe</span><q lang="ar" dir="rtl">مرحبا!</q></li>
+        <li class="tutor" tabindex="0"><span class="tutor__bubble" lang="fr">On discute ?</span><span class="tutor__face"><img class="px" src="assets/tutors/camille.svg" alt=""><img class="tutor__flag" src="assets/flags/fr.svg" alt=""></span><b>Camille</b><span class="tutor__lang">Francês</span><q lang="fr">Salut !</q></li>
+        <li class="tutor" tabindex="0"><span class="tutor__bubble" lang="en">Shall we chat?</span><span class="tutor__face"><img class="px" src="assets/tutors/sam.svg" alt=""><img class="tutor__flag" src="assets/flags/en.svg" alt=""></span><b>Sam</b><span class="tutor__lang">Inglês</span><q lang="en">Hey there!</q></li>
+        <li class="tutor" tabindex="0"><span class="tutor__bubble" lang="es">¿Charlamos?</span><span class="tutor__face"><img class="px" src="assets/tutors/lucia.svg" alt=""><img class="tutor__flag" src="assets/flags/es.svg" alt=""></span><b>Lucía</b><span class="tutor__lang">Espanhol</span><q lang="es">¡Hola!</q></li>
+        <li class="tutor" tabindex="0"><span class="tutor__bubble" lang="it">Due chiacchiere?</span><span class="tutor__face"><img class="px" src="assets/tutors/luca.svg" alt=""><img class="tutor__flag" src="assets/flags/it.svg" alt=""></span><b>Luca</b><span class="tutor__lang">Italiano</span><q lang="it">Ciao!</q></li>
+        <li class="tutor" tabindex="0"><span class="tutor__bubble" lang="zh">我们聊聊吧？</span><span class="tutor__face"><img class="px" src="assets/tutors/lin.svg" alt=""><img class="tutor__flag" src="assets/flags/zh.svg" alt=""></span><b>Lin</b><span class="tutor__lang">Chinês</span><q lang="zh">你好！</q></li>
+        <li class="tutor" tabindex="0"><span class="tutor__bubble" lang="ar" dir="rtl">هل نتحدث؟</span><span class="tutor__face"><img class="px" src="assets/tutors/layla.svg" alt=""><img class="tutor__flag" src="assets/flags/ar.svg" alt=""></span><b>Layla</b><span class="tutor__lang">Árabe</span><q lang="ar" dir="rtl">مرحبا!</q></li>
       </ul>
     </div>
   </section>
 
   <!-- Chamada final -->
-  <section class="band band--sun cta-band" id="comecar" style="--prev: var(--bg)" data-cut="arc">
+  <section class="band band--sun cta-band" id="comecar">
     <div class="wrap">
-      <div class="cta reveal">
-        <img class="cta__tico px tico-hop" src="assets/brand/tico.svg" alt="" width="96" height="96">
+      <div class="cta">
+        <img class="cta__tico px" src="assets/brand/tico.svg" alt="" width="96" height="96">
         <div>
           <h2 class="h2">Sua primeira conversa leva um minuto.</h2>
           <p class="lead">Grátis para começar. Cancele quando quiser.</p>
@@ -230,7 +247,7 @@
   </section>
 </main>
 
-<footer class="footer" style="--prev: var(--mostarda)" data-cut="steps">
+<footer class="footer">
   <div class="marquee" aria-hidden="true">
     <div class="marquee__track">
       <div class="marquee__set"><span>Olá</span><span lang="fr">Salut</span><span lang="en">Hello</span><span lang="es">¡Hola!</span><span lang="it">Ciao</span><span lang="zh">你好</span><span lang="ar">مرحبا</span><span>Olá</span><span lang="fr">Salut</span><span lang="en">Hello</span><span lang="es">¡Hola!</span><span lang="it">Ciao</span><span lang="zh">你好</span><span lang="ar">مرحبا</span></div>
@@ -242,7 +259,7 @@
     <div class="footer__brand">
       <img src="assets/brand/sotaque-logo-reverse.svg" alt="Sotaque" width="150" height="47">
       <p>Tutor de idiomas para brasileiros, do A1 ao B2. Idioma em contexto: você aprende conversando sobre o que gosta.</p>
-      <img class="px tico-hop footer__tico" src="assets/brand/tico-reverse.svg" alt="" width="56" height="56">
+      <img class="px footer__tico" src="assets/brand/tico-reverse.svg" alt="" width="56" height="56">
     </div>
 
     <nav class="footer__col" aria-label="Página">
