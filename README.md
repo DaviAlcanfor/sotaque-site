@@ -14,7 +14,7 @@
 ![HTML e CSS](https://img.shields.io/badge/HTML_e_CSS-12372F?logo=html5&logoColor=white) [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-12372F?logo=github&logoColor=white)](https://davialcanfor.github.io/sotaque-site/) [![License MIT](https://img.shields.io/badge/License_MIT-F4B331)](LICENSE)
 
 Parte do Sotaque, tutor de idiomas para brasileiros:<br>
-[core-api](https://github.com/DaviAlcanfor/sotaque-core-api) · [agents](https://github.com/DaviAlcanfor/sotaque-agents) · [channels](https://github.com/DaviAlcanfor/sotaque-channels) · [app](https://github.com/DaviAlcanfor/sotaque-app) · [design-system](https://github.com/DaviAlcanfor/sotaque-design-system) · **site**
+[core-api](https://github.com/DaviAlcanfor/sotaque-core-api) · [agents](https://github.com/DaviAlcanfor/sotaque-agents) · [channels](https://github.com/DaviAlcanfor/sotaque-channels) · [app](https://github.com/DaviAlcanfor/sotaque-app) · [database](https://github.com/DaviAlcanfor/sotaque-database) · [design-system](https://github.com/DaviAlcanfor/sotaque-design-system) · **site**
 
 </div>
 
