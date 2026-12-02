@@ -1,29 +1,64 @@
+<div align="center">
+
+<a href="https://davialcanfor.github.io/sotaque-site/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DaviAlcanfor/sotaque-design-system/main/brand/sotaque-logo-reverse.svg">
+    <img src="https://raw.githubusercontent.com/DaviAlcanfor/sotaque-design-system/main/brand/sotaque-logo.svg" alt="Sotaque" width="260">
+  </picture>
+</a>
+
 # sotaque-site
 
-Site do Sotaque. Hoje é a landing page; depois entram a política de privacidade (exigida pelas lojas, porque o app grava a voz), os termos de uso e o suporte.
+**Site e landing page.**
 
-HTML, CSS e um pouco de JS, sem build: `index.html`, `styles.css`, `main.js` (animações) e `assets/`. As animações respeitam o "reduzir movimento" do aparelho.
+![HTML e CSS](https://img.shields.io/badge/HTML_e_CSS-12372F?logo=html5&logoColor=white) [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-12372F?logo=github&logoColor=white)](https://davialcanfor.github.io/sotaque-site/) [![License MIT](https://img.shields.io/badge/License_MIT-F4B331)](LICENSE)
 
-## Ver local
+Parte do Sotaque, tutor de idiomas para brasileiros:<br>
+[core-api](https://github.com/DaviAlcanfor/sotaque-core-api) · [agents](https://github.com/DaviAlcanfor/sotaque-agents) · [channels](https://github.com/DaviAlcanfor/sotaque-channels) · [app](https://github.com/DaviAlcanfor/sotaque-app) · [design-system](https://github.com/DaviAlcanfor/sotaque-design-system) · **site**
+
+</div>
+
+---
+
+## Sobre
+
+O site do Sotaque, no ar em **https://davialcanfor.github.io/sotaque-site/**. Hoje é a landing page; depois entram a política de privacidade (as lojas exigem, porque o app grava a voz), os termos de uso e o suporte.
+
+## O que tem aqui
+
+| Arquivo | Conteúdo |
+|---|---|
+| `index.html` | A landing |
+| `styles.css` | Tokens e componentes do design system, mais as regras para celular no fim |
+| `main.js` | Animações: o chat do topo se montando e os blocos entrando ao rolar |
+| `assets/` | Logo, Tico, tutores e ícones (SVG) |
+
+Sem build e sem dependências. As animações respeitam o "reduzir movimento" do aparelho.
+
+## Como usar
 
 ```sh
 python -m http.server 8000   # http://localhost:8000
 ```
 
+A primeira versão foi gerada da tela `screens/Landing.dc.html` do [sotaque-design-system](https://github.com/DaviAlcanfor/sotaque-design-system). A partir de agora o site é editado aqui.
+
 ## Deploy
 
-Qualquer hospedagem estática serve, sem comando de build e com a raiz do repositório como pasta publicada. Vercel: importe o repositório e deixe "Framework: Other". Cloudflare Pages: "Build command" vazio, "Build output directory" `/`.
+GitHub Pages, publicando o `main` direto: cada push atualiza o site em um ou dois minutos.
 
-## De onde veio
+## Falta antes de divulgar
 
-A primeira versão foi gerada da tela "Landing page" do [sotaque-design-system](https://github.com/DaviAlcanfor/sotaque-design-system) (`screens/Landing.dc.html`), com os tokens e componentes de lá em `styles.css` e regras novas para telas menores no fim do arquivo. A partir de agora o site é editado aqui.
-
-## Falta antes de publicar
-
-- O botão "Abrir no WhatsApp" aponta para `#`: trocar pelo link `https://wa.me/<número>` quando o número do bot for público. Hoje o bot usa o número de teste da Meta, só para a allowlist.
-- Página de política de privacidade e termos.
+- O botão "Abrir no WhatsApp" aponta para `#`: trocar por `https://wa.me/<número>` quando o número do bot for público (hoje é o número de teste da Meta, só para a allowlist).
+- Política de privacidade e termos de uso.
 - Imagem de compartilhamento (`og:image`).
 
 ## Licença
 
-O código está sob MIT (`LICENSE`). A marca (nome, logo, Tico e os retratos dos tutores em `assets/`) não está incluída: todos os direitos reservados. As fontes vêm do Google Fonts (SIL Open Font License).
+Código sob a licença MIT ([LICENSE](LICENSE)). A marca (nome, logo, Tico, tutores e ilustrações) não entra na licença MIT: todos os direitos reservados. As fontes vêm do Google Fonts (SIL Open Font License).
+
+<div align="center">
+
+Feito por [Davi Alcanfor](https://github.com/DaviAlcanfor)
+
+</div>
