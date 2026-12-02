@@ -2,7 +2,7 @@
 
 Site do Sotaque. Hoje é a landing page; depois entram a política de privacidade (exigida pelas lojas, porque o app grava a voz), os termos de uso e o suporte.
 
-HTML e CSS puros, sem build: `index.html`, `styles.css` e `assets/`.
+HTML, CSS e um pouco de JS, sem build: `index.html`, `styles.css`, `main.js` (animações) e `assets/`. As animações respeitam o "reduzir movimento" do aparelho.
 
 ## Ver local
 
