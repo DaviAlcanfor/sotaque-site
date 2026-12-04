@@ -52,7 +52,6 @@ GitHub Pages, publicando o `main` direto: cada push atualiza o site em um ou doi
 
 - O botão "Abrir no WhatsApp" aponta para `#`: trocar por `https://wa.me/<número>` quando o número do bot for público (hoje é o número de teste da Meta, só para a allowlist).
 - Política de privacidade e termos de uso.
-- Imagem de compartilhamento (`og:image`).
 
 ## Licença
 
